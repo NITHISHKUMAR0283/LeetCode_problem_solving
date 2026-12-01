@@ -520,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0023-merge-k-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0061-rotate-list) |
 | [0142-linked-list-cycle-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0234-palindrome-linked-list) |
@@ -593,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0021-merge-two-sorted-lists) |
+| [0025-reverse-nodes-in-k-group](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0025-reverse-nodes-in-k-group) |
 | [0050-powx-n](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0050-powx-n) |
 | [0234-palindrome-linked-list](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1922-count-good-numbers) |
