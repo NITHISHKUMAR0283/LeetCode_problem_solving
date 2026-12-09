@@ -10,9 +10,9 @@ class Solution(object):
                 return 
             
             if remaining==0:
-                if curr not in solution:
-                    solution.append(curr[:])
-            
+                solution.append(curr[:])
+                return 
+                
             for j in range(i,len(candidates)):
                 curr.append(candidates[j])
                 explore(remaining-candidates[j],j, curr)
