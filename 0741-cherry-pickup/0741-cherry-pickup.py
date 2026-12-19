@@ -2,7 +2,7 @@ class Solution(object):
     def cherryPickup(self, grid):
 
 
-        def explore(r1,c1,r2,dp):
+        def explore(r1,c1,r2):
             c2 = r1+c1-r2
             n = len(grid)
             state = (r1,c1,r2)
@@ -20,16 +20,16 @@ class Solution(object):
                 cherry+=grid[r2][c2]
 
             best_result = max(
-                        explore(r1+1,c1,r2+1,dp),
-                        explore(r1,c1+1,r2,dp),
-                        explore(r1+1,c1,r2,dp),
-                        explore(r1,c1+1,r2+1,dp)
+                        explore(r1+1,c1,r2+1),
+                        explore(r1,c1+1,r2),
+                        explore(r1+1,c1,r2),
+                        explore(r1,c1+1,r2+1)
 
             )
             dp[state] = best_result+cherry
             return dp[state]
         dp = {}
-        ans = explore(0,0,0,dp)
+        ans = explore(0,0,0)
 
         return max(0,ans)
             
