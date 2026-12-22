@@ -15,7 +15,7 @@ class Solution(object):
                 top_ele , top_ind = stack.pop()
                 small_left = stack[-1][1]
                 no_sub = (i-top_ind)*(top_ind-small_left)
-                result=((result)%MOD+(no_sub*top_ele)%MOD)%MOD
+                result+=no_sub*top_ele
             stack.append((curr,i))
             
-        return result
+        return result%MOD
