@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2502-design-memory-allocator](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2502-design-memory-allocator) |
 | [2905-find-indices-with-index-and-value-difference-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
+| [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3434-maximum-frequency-after-subarray-operation](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3434-maximum-frequency-after-subarray-operation) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -535,6 +536,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0389-find-the-difference) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2401-longest-nice-subarray](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2401-longest-nice-subarray) |
+| [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Ordered Set
 |  |
@@ -626,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1839-longest-substring-of-all-vowels-in-order](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1839-longest-substring-of-all-vowels-in-order) |
 | [2401-longest-nice-subarray](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2401-longest-nice-subarray) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
 | [4067-longest-subarray-with-restricted-pair-sums](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/4067-longest-subarray-with-restricted-pair-sums) |
 ## Recursion
 |  |
