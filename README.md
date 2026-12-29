@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2401-longest-nice-subarray](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2401-longest-nice-subarray) |
 | [2420-find-all-good-indices](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2420-find-all-good-indices) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2502-design-memory-allocator](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2502-design-memory-allocator) |
 | [2905-find-indices-with-index-and-value-difference-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1631-path-with-minimum-effort](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1631-path-with-minimum-effort) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -431,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1319-number-of-operations-to-make-network-connected](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1631-path-with-minimum-effort](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1631-path-with-minimum-effort) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -670,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [2467-most-profitable-path-in-a-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2467-most-profitable-path-in-a-tree) |
 ## Number Theory
 |  |
 | ------- |
