@@ -361,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2295-replace-elements-in-an-array](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2295-replace-elements-in-an-array) |
+| [2336-smallest-number-in-infinite-set](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2336-smallest-number-in-infinite-set) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2502-design-memory-allocator](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2502-design-memory-allocator) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3121-count-the-number-of-special-characters-ii) |
@@ -542,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2336-smallest-number-in-infinite-set](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2336-smallest-number-in-infinite-set) |
 ## Bitmask
 |  |
 | ------- |
@@ -690,6 +692,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1631-path-with-minimum-effort) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1648-sell-diminishing-valued-colored-balls) |
+| [2336-smallest-number-in-infinite-set](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2336-smallest-number-in-infinite-set) |
 ## Shortest Path
 |  |
 | ------- |
@@ -737,6 +740,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0622-design-circular-queue](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0901-online-stock-span) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1381-design-a-stack-with-increment-operation) |
+| [2336-smallest-number-in-infinite-set](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2336-smallest-number-in-infinite-set) |
 | [2502-design-memory-allocator](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2502-design-memory-allocator) |
 ## Sqrt Decomposition
 |  |
