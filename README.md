@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2467-most-profitable-path-in-a-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2502-design-memory-allocator](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2502-design-memory-allocator) |
 | [2615-sum-of-distances](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2615-sum-of-distances) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [2905-find-indices-with-index-and-value-difference-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2905-find-indices-with-index-and-value-difference-ii) |
 | [2919-minimum-increment-operations-to-make-array-beautiful](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2919-minimum-increment-operations-to-make-array-beautiful) |
 | [3097-shortest-subarray-with-or-at-least-k-ii](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/3097-shortest-subarray-with-or-at-least-k-ii) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2055-plates-between-candles](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2055-plates-between-candles) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Two Pointers
 |  |
 | ------- |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1631-path-with-minimum-effort](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1631-path-with-minimum-effort) |
 | [2467-most-profitable-path-in-a-tree](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2467-most-profitable-path-in-a-tree) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -529,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0741-cherry-pickup](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0741-cherry-pickup) |
 | [0827-making-a-large-island](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0827-making-a-large-island) |
 | [1631-path-with-minimum-effort](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1631-path-with-minimum-effort) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Enumeration
 |  |
 | ------- |
@@ -666,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1631-path-with-minimum-effort](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1631-path-with-minimum-effort) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Graph Theory
 |  |
 | ------- |
@@ -701,6 +706,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1631-path-with-minimum-effort](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1631-path-with-minimum-effort) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [2336-smallest-number-in-infinite-set](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2336-smallest-number-in-infinite-set) |
+| [2812-find-the-safest-path-in-a-grid](https://github.com/NITHISHKUMAR0283/LeetCode_problem_solving/tree/master/2812-find-the-safest-path-in-a-grid) |
 ## Shortest Path
 |  |
 | ------- |
